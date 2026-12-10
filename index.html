@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Kedai Teduh</title>
+    <script src="script.js">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Karla:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo">Kedai Teduh</a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Ngopi dulu, panasnya nanti saja.</h1>
+        <p>Kopi susu, teh, dan camilan hangat. Duduk selama yang kamu mau.</p>
+        <a href="#menu" class="tombol">Lihat menu</a>
+      </div>
+      <div class="ubin" aria-hidden="true"></div>
+    </section>
+
+    <main>
+      <section id="menu">
+        <h2>Menu</h2>
+        <div class="filter">
+          <button class="aktif" data-kategori="semua">Semua</button>
+          <button data-kategori="kopi">Kopi</button>
+          <button data-kategori="nonkopi">Non-kopi</button>
+          <button data-kategori="camilan">Camilan</button>
+        </div>
+        <ul id="daftar-menu"></ul>
+      </section>
+
+      <section id="pesanan">
+        <h2>Pesananmu</h2>
+        <ul id="daftar-pesanan"></ul>
+        <p>Total: <strong id="total">Rp0</strong></p>
+        <button id="kosongkan" class="tombol">Kosongkan pesanan</button>
+      </section>
+
+      <section id="tentang">
+        <h2>Tentang kami</h2>
+        <p>
+          Kedai Teduh adalah kedai kecil untuk mengobrol, mengerjakan tugas,
+          atau sekadar menunggu hujan reda.
+        </p>
+      </section>
+
+      <section id="lokasi">
+        <h2>Lokasi dan jam buka</h2>
+        <p>Jl. roggosokowati. 12 (pamekasan,jawatimur)</p>
+        <p>Setiap hari, 09.00 sampai 22.00</p>
+      </section>
+    </main>
+
+    <footer>&copy; 2026 Kedai Teduh</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
